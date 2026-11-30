@@ -643,6 +643,156 @@
       ],
       "notes": "Sweet-smoky and creamy without any cream. The charred corn and crunchy toppings make it fun.",
       "addedBy": ""
+    },
+    {
+      "id": "mwsh1burger01",
+      "name": "Seasoned burger patties",
+      "servings": 4,
+      "time": "20 min",
+      "tags": [
+        "dinner",
+        "quick",
+        "pantry"
+      ],
+      "ingredients": [
+        {
+          "quantity": 1.5,
+          "unit": "lb",
+          "name": "ground beef",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "salt",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "black pepper",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "garlic powder",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "onion powder",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "paprika",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "cayenne pepper",
+          "optional": true
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "ground mustard",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Mix the salt, pepper, garlic powder, onion powder, paprika, and the optional cayenne and mustard.",
+        "Divide the beef into 4 patties, handling it as little as possible. Press a dimple in the center of each.",
+        "Sprinkle the seasoning on the outside just before cooking.",
+        "Sear 3-4 minutes per side for medium."
+      ],
+      "notes": "Shortcut: use 1 tsp per patty of Memphis style rub or St. Elmo steak seasoning. Good with smoky paprika oven fries.",
+      "addedBy": ""
+    },
+    {
+      "id": "mwsh1salmon01",
+      "name": "Smoky garlic-herb salmon",
+      "servings": 2,
+      "time": "20 min",
+      "tags": [
+        "dinner",
+        "quick",
+        "fish"
+      ],
+      "ingredients": [
+        {
+          "quantity": 2,
+          "unit": "",
+          "name": "salmon filet",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tbsp",
+          "name": "peanut oil",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "paprika",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "garlic powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "onion powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "dill weed",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "salt",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "black pepper",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "apple cider vinegar",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "",
+          "name": "lemon",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Heat the oven to 425F, or heat a skillet over medium-high.",
+        "Pat the salmon dry. Mix the paprika, garlic powder, onion powder, dill, salt and pepper, and rub it over the filets with the oil.",
+        "Oven: bake 10-12 minutes. Skillet: sear skin-side down 4 minutes, flip, cook 3-4 more minutes.",
+        "Finish with a splash of apple cider vinegar or a squeeze of lemon."
+      ],
+      "notes": "Cooked when it flakes easily, about 145F inside.",
+      "addedBy": ""
     }
   ]
 }
