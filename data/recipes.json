@@ -793,6 +793,78 @@
       ],
       "notes": "Cooked when it flakes easily, about 145F inside.",
       "addedBy": ""
+    },
+    {
+      "id": "mwsh2rice001",
+      "name": "Skillet toasted rice",
+      "servings": 2,
+      "time": "25 min",
+      "tags": [
+        "side",
+        "quick",
+        "rice"
+      ],
+      "ingredients": [
+        {
+          "quantity": 1,
+          "unit": "cup",
+          "name": "long-grain white rice",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tbsp",
+          "name": "olive oil",
+          "optional": false
+        },
+        {
+          "quantity": 1.75,
+          "unit": "cup",
+          "name": "chicken stock",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "salt",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "garlic powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "cup",
+          "name": "corn",
+          "optional": true
+        },
+        {
+          "quantity": 0.5,
+          "unit": "",
+          "name": "lemon",
+          "optional": true
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "dill weed",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Optional: rinse the rice until the water runs mostly clear, then shake it very dry.",
+        "Warm the olive oil in a skillet with a tight lid over medium heat for about 1 minute.",
+        "Add the rice and stir often for 3-5 minutes until opaque, lightly golden and nutty-smelling. Add the garlic powder in the last 30 seconds.",
+        "Pour in the stock (or water) and salt. Stir once and bring to a boil.",
+        "Turn the heat to low, cover tightly and cook 15 minutes without lifting the lid.",
+        "Take off the heat and rest, covered, 5 minutes. Fluff with a fork.",
+        "Optional: stir in corn, lemon juice and dill."
+      ],
+      "notes": "If still crunchy, add 2 tbsp water, cover and cook 3-5 more minutes. Start the rice first, then season the salmon; it finishes just as the rice rests. Pairs with Smoky garlic-herb salmon.",
+      "addedBy": ""
     }
   ]
 }
