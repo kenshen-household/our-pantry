@@ -865,6 +865,74 @@
       ],
       "notes": "If still crunchy, add 2 tbsp water, cover and cook 3-5 more minutes. Start the rice first, then season the salmon; it finishes just as the rice rests. Pairs with Smoky garlic-herb salmon.",
       "addedBy": ""
+    },
+    {
+      "id": "mwsh3yogurt01",
+      "name": "Lemon-dill yogurt sauce",
+      "servings": 2,
+      "time": "5 min",
+      "tags": [
+        "sauce",
+        "quick",
+        "fish"
+      ],
+      "ingredients": [
+        {
+          "quantity": 0.5,
+          "unit": "cup",
+          "name": "plain yogurt",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tbsp",
+          "name": "lemon juice",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "dill weed",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "garlic powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "onion powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "salt",
+          "optional": false
+        },
+        {
+          "quantity": null,
+          "unit": "",
+          "name": "black pepper",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "olive oil",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Stir everything together in a small bowl.",
+        "Taste and adjust: add more lemon if flat, or a splash of water if too thick to drizzle.",
+        "Let it sit while the salmon cooks so the flavors blend. Spoon over the filet or serve on the side."
+      ],
+      "notes": "Smoky version: swap the dill for 1/4 tsp paprika and a pinch of cayenne. Apple cider vinegar (1 tsp) can replace the lemon juice. Sour cream thinned with lemon works if there's no yogurt. Pairs with Smoky garlic-herb salmon.",
+      "addedBy": ""
     }
   ]
 }
