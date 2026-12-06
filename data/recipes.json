@@ -1003,6 +1003,138 @@
       ],
       "notes": "Made with a Meijer cheese sub bun and no butter. Skip the extra cheese for a lighter version. Slice the bun into 1 inch pieces, brush with oil and bake 5-6 minutes for soup dippers. Pairs with soups and stews.",
       "addedBy": ""
+    },
+    {
+      "id": "mwsh5porksoup",
+      "name": "Hearty pork, sweet potato and veggie mix soup",
+      "servings": 6,
+      "time": "2 hr",
+      "tags": [
+        "dinner",
+        "soup",
+        "pantry",
+        "make ahead"
+      ],
+      "ingredients": [
+        {
+          "quantity": 1.5,
+          "unit": "lb",
+          "name": "pork stew meat",
+          "optional": false
+        },
+        {
+          "quantity": 2,
+          "unit": "tbsp",
+          "name": "peanut oil",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "",
+          "name": "onion",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "garlic powder",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tbsp",
+          "name": "paprika",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "ground cumin",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "tsp",
+          "name": "Italian seasoning",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "ground cinnamon",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "cayenne pepper",
+          "optional": true
+        },
+        {
+          "quantity": 2,
+          "unit": "tsp",
+          "name": "salt",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "black pepper",
+          "optional": false
+        },
+        {
+          "quantity": 2,
+          "unit": "tbsp",
+          "name": "tomato paste",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "cup",
+          "name": "veggie soup mix",
+          "optional": false
+        },
+        {
+          "quantity": 2,
+          "unit": "cup",
+          "name": "chicken stock",
+          "optional": false
+        },
+        {
+          "quantity": 3,
+          "unit": "cup",
+          "name": "water",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "can",
+          "name": "diced tomatoes",
+          "optional": false
+        },
+        {
+          "quantity": 2,
+          "unit": "",
+          "name": "sweet potatoes",
+          "optional": false
+        },
+        {
+          "quantity": 1,
+          "unit": "",
+          "name": "bay leaf",
+          "optional": false
+        }
+      ],
+      "steps": [
+        "Rinse the veggie soup mix in a strainer and pick out any debris.",
+        "Pat the pork dry and toss with the paprika, cumin, cinnamon, cayenne, salt and pepper. Brown in the oil in two batches over medium-high heat. Set aside.",
+        "Cook the onion in the same pot 4-5 minutes. Add the garlic powder, Italian seasoning and tomato paste and cook 1 minute.",
+        "Return the pork. Add the soup mix, stock, 3 cups water and the bay leaf. Bring to a boil, cover, and simmer 45-60 minutes, until the pork and beans are nearly tender. Check the bag for the mix's own time.",
+        "Stir in the diced tomatoes (with juice) and the sweet potatoes cut into 3/4 inch chunks. Simmer 25-30 minutes more, until everything is tender. Add water if it gets too thick.",
+        "Remove the bay leaf, taste, and adjust the salt. Rest 5 minutes; it thickens as it sits."
+      ],
+      "notes": "Uses Bob's Red Mill veggie soup mix (about a third of the 12 oz bag). Add the tomatoes only after the beans are tender, since acid keeps them firm. If it tastes bland: add salt, then 1 tsp apple cider vinegar, a 3 inch piece of kombu simmered 10 minutes, a little tomato paste, or toasted paprika and cumin. Finish with black pepper, olive oil or the lemon-dill yogurt sauce. Smaller pork cubes (3/4 inch) speed it up. Pairs with garlic-herb olive oil cheese bread.",
+      "addedBy": ""
     }
   ]
 }
