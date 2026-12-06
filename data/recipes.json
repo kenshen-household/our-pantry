@@ -933,6 +933,76 @@
       ],
       "notes": "Smoky version: swap the dill for 1/4 tsp paprika and a pinch of cayenne. Apple cider vinegar (1 tsp) can replace the lemon juice. Sour cream thinned with lemon works if there's no yogurt. Pairs with Smoky garlic-herb salmon.",
       "addedBy": ""
+    },
+    {
+      "id": "mwsh4garlicbrd",
+      "name": "Garlic-herb olive oil cheese bread",
+      "servings": 4,
+      "time": "15 min",
+      "tags": [
+        "side",
+        "quick",
+        "bread"
+      ],
+      "ingredients": [
+        {
+          "quantity": 1,
+          "unit": "",
+          "name": "cheese sub bun (about 12 in)",
+          "optional": false
+        },
+        {
+          "quantity": 2,
+          "unit": "tbsp",
+          "name": "olive oil",
+          "optional": false
+        },
+        {
+          "quantity": 0.75,
+          "unit": "tsp",
+          "name": "garlic powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.5,
+          "unit": "tsp",
+          "name": "Italian seasoning",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "onion powder",
+          "optional": false
+        },
+        {
+          "quantity": 0.25,
+          "unit": "tsp",
+          "name": "salt",
+          "optional": false
+        },
+        {
+          "quantity": null,
+          "unit": "",
+          "name": "paprika",
+          "optional": false
+        },
+        {
+          "quantity": null,
+          "unit": "",
+          "name": "shredded cheese",
+          "optional": true
+        }
+      ],
+      "steps": [
+        "Heat the oven to 400F.",
+        "Stir the olive oil, garlic powder, Italian seasoning, onion powder and salt in a small bowl. Let it sit 2 minutes.",
+        "Split the bun lengthwise. Brush the oil mixture over the cut sides, out to the edges, then add a pinch of paprika and the cheese if using.",
+        "Bake cut-side up 8-10 minutes until golden. Broil 1 minute for extra crunch, watching closely.",
+        "Slice into 2 inch pieces and serve right away with soup."
+      ],
+      "notes": "Made with a Meijer cheese sub bun and no butter. Skip the extra cheese for a lighter version. Slice the bun into 1 inch pieces, brush with oil and bake 5-6 minutes for soup dippers. Pairs with soups and stews.",
+      "addedBy": ""
     }
   ]
 }
